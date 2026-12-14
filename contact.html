@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ติดต่อ | Portfolio สมหญิง ใจดี</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{fontFamily:{heading:["Prompt","sans-serif"],sans:["Sarabun","sans-serif"]}}}}</script>
+</head>
+<body data-page="contact.html" class="font-sans text-stone-700 bg-white">
+<div id="navbar"></div>
+
+<main class="max-w-6xl mx-auto px-5 py-14">
+  <h1 class="font-heading text-3xl md:text-4xl font-semibold text-stone-900">ติดต่อ</h1>
+  <p class="mt-2">ยินดีตอบทุกคำถามจากคณะกรรมการและอาจารย์</p>
+
+  <div class="grid md:grid-cols-2 gap-10 mt-10">
+    <section class="space-y-5">
+      <ul class="space-y-4 rounded-2xl bg-rose-50 p-6">
+        <li>📧 <span class="font-medium text-stone-900">อีเมล:</span> somying.example@email.com</li>
+        <li>📱 <span class="font-medium text-stone-900">โทรศัพท์:</span> 081-234-5678</li>
+        <li>💬 <span class="font-medium text-stone-900">Line:</span> @somying.j</li>
+        <li>📷 <span class="font-medium text-stone-900">Instagram:</span> @somying.portfolio</li>
+      </ul>
+      <div class="flex items-center gap-5">
+        <!-- เปลี่ยนเป็น QR Code Line ของคุณ: images/qrcode.png -->
+        <img src="https://images.unsplash.com/photo-1595079676339-1534801ad6cf?auto=format&fit=crop&w=800&q=80" alt="QR Code Line" class="w-40 h-40 object-cover aspect-square rounded-2xl border border-rose-100">
+        <p class="text-sm">สแกน QR Code<br>เพื่อเพิ่มเพื่อนทาง Line</p>
+      </div>
+    </section>
+
+    <form id="contactForm" class="space-y-4 rounded-2xl border border-rose-100 p-6">
+      <div><label for="name" class="block text-sm font-medium text-stone-900 mb-1">ชื่อ</label>
+        <input id="name" required class="w-full rounded-xl border border-rose-200 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-rose-300"></div>
+      <div><label for="email" class="block text-sm font-medium text-stone-900 mb-1">อีเมล</label>
+        <input id="email" type="email" required class="w-full rounded-xl border border-rose-200 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-rose-300"></div>
+      <div><label for="msg" class="block text-sm font-medium text-stone-900 mb-1">ข้อความ</label>
+        <textarea id="msg" rows="5" required class="w-full rounded-xl border border-rose-200 px-4 py-2 focus:outline-none focus:ring-2 focus:ring-rose-300"></textarea></div>
+      <button class="w-full py-3 rounded-full bg-rose-400 text-white font-medium hover:bg-rose-500 transition">ส่งข้อความ</button>
+      <p id="sent" class="hidden text-center text-rose-500 font-medium">ส่งข้อความเรียบร้อยแล้ว ขอบคุณค่ะ</p>
+    </form>
+  </div>
+</main>
+
+<div id="footer"></div>
+<script src="js/main.js"></script>
+<script>
+  // ตัวอย่างเท่านั้น: ยังไม่ส่งข้อมูลไปเซิร์ฟเวอร์ (ถ้าต้องการให้ส่งจริง ใช้ Formspree / Google Forms)
+  document.getElementById('contactForm').addEventListener('submit', e => {
+    e.preventDefault(); e.target.reset(); document.getElementById('sent').classList.remove('hidden');
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผลงานและโครงงาน | Portfolio สมหญิง ใจดี</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{fontFamily:{heading:["Prompt","sans-serif"],sans:["Sarabun","sans-serif"]}}}}</script>
+</head>
+<body data-page="projects.html" class="font-sans text-stone-700 bg-white">
+<div id="navbar"></div>
+
+<main class="max-w-6xl mx-auto px-5 py-14">
+  <h1 class="font-heading text-3xl md:text-4xl font-semibold text-stone-900">ผลงานและโครงงาน</h1>
+  <p class="mt-2">เลือกหมวดหมู่เพื่อกรองผลงาน และกด "ดูรายละเอียด" เพื่อดูภาพขนาดใหญ่</p>
+
+  <div class="flex flex-wrap gap-2 mt-8" id="filters">
+    <button data-filter="all" class="filter-btn px-5 py-2 rounded-full text-sm font-medium bg-rose-400 text-white">ทั้งหมด</button>
+    <button data-filter="academic" class="filter-btn px-5 py-2 rounded-full text-sm font-medium bg-rose-50 text-stone-700 hover:bg-rose-100">วิชาการ</button>
+    <button data-filter="creative" class="filter-btn px-5 py-2 rounded-full text-sm font-medium bg-rose-50 text-stone-700 hover:bg-rose-100">กิจกรรม/สร้างสรรค์</button>
+  </div>
+
+  <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 mt-8" id="grid">
+      <article class="project-card rounded-2xl overflow-hidden border border-rose-100 bg-white flex flex-col" data-cat="academic" data-title="เครื่องกรองน้ำจากเปลือกกล้วย" data-desc="โครงงานวิทยาศาสตร์ศึกษาประสิทธิภาพการดูดซับโลหะหนักในน้ำ ได้เหรียญทองระดับเขตพื้นที่ปี 2568 ทดลองซ้ำ 30 ครั้งและวิเคราะห์ผลด้วยสถิติ">
+        <!-- เปลี่ยนเป็นรูปปกผลงาน: images/project1.jpg -->
+        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80" alt="เครื่องกรองน้ำจากเปลือกกล้วย" class="w-full aspect-video object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="text-xs font-medium text-rose-500 bg-rose-50 rounded-full px-3 py-1 self-start">วิชาการ</span>
+          <h3 class="font-heading font-medium text-stone-900 mt-3">เครื่องกรองน้ำจากเปลือกกล้วย</h3>
+          <p class="text-sm mt-1 flex-1">โครงงานวิทยาศาสตร์ศึกษาประสิทธิภาพการดูดซับโลหะหนักในน้ำ ได้เหรียญทองระดับเขตพื้นที่ปี 2568 ทดลองซ้ำ 30 ครั้งและวิเคราะห์ผลด้วยสถิติ</p>
+          <button class="detail-btn mt-4 px-4 py-2 rounded-full bg-rose-400 text-white text-sm font-medium hover:bg-rose-500 transition">ดูรายละเอียด</button>
+        </div>
+      </article>
+      <article class="project-card rounded-2xl overflow-hidden border border-rose-100 bg-white flex flex-col" data-cat="academic" data-title="แอป เตือนยา สำหรับผู้สูงอายุ" data-desc="แอปมือถือที่เตือนเวลากินยาด้วยเสียงและตัวอักษรขนาดใหญ่ พัฒนาด้วย Flutter และทดลองใช้กับผู้สูงอายุ 12 ท่านในชุมชน">
+        <!-- เปลี่ยนเป็นรูปปกผลงาน: images/project2.jpg -->
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=80" alt="แอป เตือนยา สำหรับผู้สูงอายุ" class="w-full aspect-video object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="text-xs font-medium text-rose-500 bg-rose-50 rounded-full px-3 py-1 self-start">วิชาการ</span>
+          <h3 class="font-heading font-medium text-stone-900 mt-3">แอป เตือนยา สำหรับผู้สูงอายุ</h3>
+          <p class="text-sm mt-1 flex-1">แอปมือถือที่เตือนเวลากินยาด้วยเสียงและตัวอักษรขนาดใหญ่ พัฒนาด้วย Flutter และทดลองใช้กับผู้สูงอายุ 12 ท่านในชุมชน</p>
+          <button class="detail-btn mt-4 px-4 py-2 rounded-full bg-rose-400 text-white text-sm font-medium hover:bg-rose-500 transition">ดูรายละเอียด</button>
+        </div>
+      </article>
+      <article class="project-card rounded-2xl overflow-hidden border border-rose-100 bg-white flex flex-col" data-cat="academic" data-title="บทความวิจัย: ฝุ่น PM2.5 ในโรงเรียน" data-desc="เก็บข้อมูลคุณภาพอากาศในห้องเรียน 4 จุดเป็นเวลา 2 เดือน เสนอแนวทางลดฝุ่นด้วยพัดลมและแผ่นกรอง นำเสนอในงานวิชาการระดับจังหวัด">
+        <!-- เปลี่ยนเป็นรูปปกผลงาน: images/project3.jpg -->
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80" alt="บทความวิจัย: ฝุ่น PM2.5 ในโรงเรียน" class="w-full aspect-video object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="text-xs font-medium text-rose-500 bg-rose-50 rounded-full px-3 py-1 self-start">วิชาการ</span>
+          <h3 class="font-heading font-medium text-stone-900 mt-3">บทความวิจัย: ฝุ่น PM2.5 ในโรงเรียน</h3>
+          <p class="text-sm mt-1 flex-1">เก็บข้อมูลคุณภาพอากาศในห้องเรียน 4 จุดเป็นเวลา 2 เดือน เสนอแนวทางลดฝุ่นด้วยพัดลมและแผ่นกรอง นำเสนอในงานวิชาการระดับจังหวัด</p>
+          <button class="detail-btn mt-4 px-4 py-2 rounded-full bg-rose-400 text-white text-sm font-medium hover:bg-rose-500 transition">ดูรายละเอียด</button>
+        </div>
+      </article>
+      <article class="project-card rounded-2xl overflow-hidden border border-rose-100 bg-white flex flex-col" data-cat="creative" data-title="ค่ายสอนโค้ดให้น้อง" data-desc="ออกแบบหลักสูตรและเป็นหัวหน้าทีมจัดค่ายสอน Scratch ให้นักเรียนประถม 40 คน ภายใน 2 วัน">
+        <!-- เปลี่ยนเป็นรูปปกผลงาน: images/project4.jpg -->
+        <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80" alt="ค่ายสอนโค้ดให้น้อง" class="w-full aspect-video object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="text-xs font-medium text-rose-500 bg-rose-50 rounded-full px-3 py-1 self-start">กิจกรรม/สร้างสรรค์</span>
+          <h3 class="font-heading font-medium text-stone-900 mt-3">ค่ายสอนโค้ดให้น้อง</h3>
+          <p class="text-sm mt-1 flex-1">ออกแบบหลักสูตรและเป็นหัวหน้าทีมจัดค่ายสอน Scratch ให้นักเรียนประถม 40 คน ภายใน 2 วัน</p>
+          <button class="detail-btn mt-4 px-4 py-2 rounded-full bg-rose-400 text-white text-sm font-medium hover:bg-rose-500 transition">ดูรายละเอียด</button>
+        </div>
+      </article>
+      <article class="project-card rounded-2xl overflow-hidden border border-rose-100 bg-white flex flex-col" data-cat="creative" data-title="นิทรรศการวิทยาศาสตร์โรงเรียน" data-desc="ออกแบบบูธและสื่อนำเสนอโครงงานในงานวันวิทยาศาสตร์ มีผู้เข้าชมกว่า 300 คน">
+        <!-- เปลี่ยนเป็นรูปปกผลงาน: images/project5.jpg -->
+        <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=80" alt="นิทรรศการวิทยาศาสตร์โรงเรียน" class="w-full aspect-video object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="text-xs font-medium text-rose-500 bg-rose-50 rounded-full px-3 py-1 self-start">กิจกรรม/สร้างสรรค์</span>
+          <h3 class="font-heading font-medium text-stone-900 mt-3">นิทรรศการวิทยาศาสตร์โรงเรียน</h3>
+          <p class="text-sm mt-1 flex-1">ออกแบบบูธและสื่อนำเสนอโครงงานในงานวันวิทยาศาสตร์ มีผู้เข้าชมกว่า 300 คน</p>
+          <button class="detail-btn mt-4 px-4 py-2 rounded-full bg-rose-400 text-white text-sm font-medium hover:bg-rose-500 transition">ดูรายละเอียด</button>
+        </div>
+      </article>
+      <article class="project-card rounded-2xl overflow-hidden border border-rose-100 bg-white flex flex-col" data-cat="creative" data-title="นิตยสารโรงเรียน ฉบับสิ่งแวดล้อม" data-desc="เป็นบรรณาธิการและช่างภาพ จัดทำนิตยสารดิจิทัลเกี่ยวกับการลดขยะในโรงเรียน">
+        <!-- เปลี่ยนเป็นรูปปกผลงาน: images/project6.jpg -->
+        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80" alt="นิตยสารโรงเรียน ฉบับสิ่งแวดล้อม" class="w-full aspect-video object-cover">
+        <div class="p-5 flex flex-col flex-1">
+          <span class="text-xs font-medium text-rose-500 bg-rose-50 rounded-full px-3 py-1 self-start">กิจกรรม/สร้างสรรค์</span>
+          <h3 class="font-heading font-medium text-stone-900 mt-3">นิตยสารโรงเรียน ฉบับสิ่งแวดล้อม</h3>
+          <p class="text-sm mt-1 flex-1">เป็นบรรณาธิการและช่างภาพ จัดทำนิตยสารดิจิทัลเกี่ยวกับการลดขยะในโรงเรียน</p>
+          <button class="detail-btn mt-4 px-4 py-2 rounded-full bg-rose-400 text-white text-sm font-medium hover:bg-rose-500 transition">ดูรายละเอียด</button>
+        </div>
+      </article>
+  </div>
+</main>
+
+<!-- Modal: รูปในป๊อปอัปจะดึงมาจากรูปปกของการ์ดโดยอัตโนมัติ ไม่ต้องแก้แยก -->
+<div id="modal" data-overlay class="hidden fixed inset-0 z-50 bg-black/60 flex items-center justify-center p-4">
+  <div class="bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto relative">
+    <button id="modalClose" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 text-xl shadow hover:bg-rose-100" aria-label="ปิด">✕</button>
+    <img id="modalImg" src="" alt="" class="w-full aspect-video object-cover rounded-t-3xl">
+    <div class="p-6">
+      <h2 id="modalTitle" class="font-heading text-2xl font-semibold text-stone-900"></h2>
+      <p id="modalDesc" class="mt-3 leading-relaxed"></p>
+    </div>
+  </div>
+</div>
+
+<div id="footer"></div>
+<script src="js/main.js"></script>
+<script>
+  const cards = document.querySelectorAll('.project-card');
+  const modal = document.getElementById('modal');
+
+  // กรองหมวดหมู่
+  document.querySelectorAll('.filter-btn').forEach(btn => btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn').forEach(b => { b.className = 'filter-btn px-5 py-2 rounded-full text-sm font-medium bg-rose-50 text-stone-700 hover:bg-rose-100'; });
+    btn.className = 'filter-btn px-5 py-2 rounded-full text-sm font-medium bg-rose-400 text-white';
+    cards.forEach(c => c.classList.toggle('hidden', btn.dataset.filter !== 'all' && c.dataset.cat !== btn.dataset.filter));
+  }));
+
+  // เปิด Modal
+  cards.forEach(c => c.querySelector('.detail-btn').addEventListener('click', () => {
+    const img = c.querySelector('img');
+    document.getElementById('modalImg').src = img.src.replace('w=800', 'w=1400');
+    document.getElementById('modalImg').alt = c.dataset.title;
+    document.getElementById('modalTitle').textContent = c.dataset.title;
+    document.getElementById('modalDesc').textContent = c.dataset.desc;
+    modal.classList.remove('hidden');
+  }));
+  document.getElementById('modalClose').onclick = () => modal.classList.add('hidden');
+  modal.addEventListener('click', e => { if (e.target === modal) modal.classList.add('hidden'); });
+</script>
+</body>
+</html>
